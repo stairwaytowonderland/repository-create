@@ -1,3 +1,9 @@
+## [1.109.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.108.0...v1.109.0) (2026-12-17)
+
+### ✨ Features
+
+* using info instead of debug for actionPolicy ([2f0220e](https://github.com/stairwaytowonderland/repository-create/commit/2f0220e4dc2df6cd7c4fc15dcd40bc13607763ff))
+
 ## [1.108.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.107.0...v1.108.0) (2026-12-17)
 
 ### ✨ Features
