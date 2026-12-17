@@ -1,3 +1,14 @@
+## [1.107.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.106.0...v1.107.0) (2026-12-17)
+
+### ✨ Features
+
+* update action policy ([e9617e4](https://github.com/stairwaytowonderland/repository-create/commit/e9617e434019a68708daa879e1f8a2c322cc50c6))
+
+### 🔧 Chores
+
+* **deps:** bump the npm group across 1 directory with 12 updates ([#39](https://github.com/stairwaytowonderland/repository-create/issues/39)) ([327025f](https://github.com/stairwaytowonderland/repository-create/commit/327025fe8e0c436682f5debc7ec4b8f46d895d01))
+* **deps:** bump the npm group with 2 updates ([#40](https://github.com/stairwaytowonderland/repository-create/issues/40)) ([2d38661](https://github.com/stairwaytowonderland/repository-create/commit/2d3866117e5a9c9288411274c80154a0de8fa755))
+
 ## [1.106.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.105.0...v1.106.0) (2026-11-25)
 
 ### ✨ Features
