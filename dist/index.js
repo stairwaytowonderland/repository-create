@@ -40508,6 +40508,13 @@ function setFailed(message) {
     error(message);
 }
 /**
+ * Writes debug message to user log
+ * @param message debug message
+ */
+function debug(message) {
+    issueCommand('debug', {}, message);
+}
+/**
  * Adds an error issue
  * @param message error issue message. Errors will be converted to string via toString()
  * @param properties optional properties to add to the annotation.
@@ -74253,7 +74260,7 @@ async function createActionPolicies(octokit, { owner, repo, actionPolicies }) {
     const results = [];
     for (const actionPolicy of actionPolicies) {
         info(`  Creating action policy "${actionPolicy.name}"...`);
-        info(`  Action policy details: ${JSON.stringify(actionPolicy, null, 2)}`);
+        debug(`  Action policy details: ${JSON.stringify(actionPolicy, null, 2)}`);
         try {
             const { data } = await octokit.request('POST /repos/{owner}/{repo}/actions/policies', {
                 owner,
@@ -75142,10 +75149,15 @@ const actionPolicyDefaults = [
                             type: 'Bot',
                         },
                         /** GitHub App: Organization Repo User */
-                        // {
-                        // 	id: 141417126,
-                        // 	type: 'IntegrationInstallation',
-                        // },
+                        {
+                            id: 141417126,
+                            type: 'IntegrationInstallation',
+                        },
+                        /** GitHub App: Organization Repo Creator */
+                        {
+                            id: 141197730,
+                            type: 'IntegrationInstallation',
+                        },
                         /** Developers: https://github.com/orgs/stairwaytowonderland/teams/developers */
                         // {
                         // 	id: 18093812,

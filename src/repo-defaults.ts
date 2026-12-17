@@ -147,10 +147,15 @@ export const actionPolicyDefaults: ActionPolicy[] = [
 							type: 'Bot',
 						},
 						/** GitHub App: Organization Repo User */
-						// {
-						// 	id: 141417126,
-						// 	type: 'IntegrationInstallation',
-						// },
+						{
+							id: 141417126,
+							type: 'IntegrationInstallation',
+						},
+						/** GitHub App: Organization Repo Creator */
+						{
+							id: 141197730,
+							type: 'IntegrationInstallation',
+						},
 						/** Developers: https://github.com/orgs/stairwaytowonderland/teams/developers */
 						// {
 						// 	id: 18093812,
