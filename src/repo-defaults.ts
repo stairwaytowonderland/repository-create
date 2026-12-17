@@ -132,28 +132,33 @@ export const actionPolicyDefaults: ActionPolicy[] = [
 		 */
 		enforcement: 'active',
 		rules: [
-			// {
-			// 	type: 'restrict_actions_actors',
-			// 	parameters: {
-			// 		allowed_actors: [
-			// 			/** Read: https://github.com/organizations/stairwaytowonderland/settings/roles */
-			// 			// {
-			// 			// 	id: 4,
-			// 			// 	type: 'RepositoryRole',
-			// 			// },
-			// 			/** Write: https://github.com/organizations/stairwaytowonderland/settings/roles */
-			// 			{
-			// 				id: 4,
-			// 				type: 'RepositoryRole',
-			// 			},
-			// 			/** users: https://github.com/orgs/stairwaytowonderland/teams/users */
-			// 			{
-			// 				id: 18093812,
-			// 				type: 'Team',
-			// 			},
-			// 		],
-			// 	},
-			// },
+			{
+				type: 'restrict_actions_actors',
+				parameters: {
+					allowed_actors: [
+						/** Maintain: https://github.com/organizations/stairwaytowonderland/settings/roles */
+						{
+							id: 2,
+							type: 'RepositoryRole',
+						},
+						/** dependabot[bot] */
+						{
+							id: 49699333,
+							type: 'Bot',
+						},
+						/** GitHub App: Organization Repo User */
+						// {
+						// 	id: 141417126,
+						// 	type: 'IntegrationInstallation',
+						// },
+						/** Developers: https://github.com/orgs/stairwaytowonderland/teams/developers */
+						// {
+						// 	id: 18093812,
+						// 	type: 'Team',
+						// },
+					],
+				},
+			},
 		],
 	},
 ]
