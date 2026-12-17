@@ -1,3 +1,9 @@
+## [1.112.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.111.0...v1.112.0) (2026-12-17)
+
+### ✨ Features
+
+* update default-action-policy ([9cc712b](https://github.com/stairwaytowonderland/repository-create/commit/9cc712b5989eaafb83bef2a008720f050f9b59c7))
+
 ## [1.111.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.110.0...v1.111.0) (2026-12-17)
 
 ### ✨ Features
