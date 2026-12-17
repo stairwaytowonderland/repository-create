@@ -1,3 +1,9 @@
+## [1.108.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.107.0...v1.108.0) (2026-12-17)
+
+### ✨ Features
+
+* adding debug ([520f0f0](https://github.com/stairwaytowonderland/repository-create/commit/520f0f07b835abf9a020ce34860be2125c561c7e))
+
 ## [1.107.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.106.0...v1.107.0) (2026-12-17)
 
 ### ✨ Features
