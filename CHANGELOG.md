@@ -1,3 +1,9 @@
+## [1.111.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.110.0...v1.111.0) (2026-12-17)
+
+### ✨ Features
+
+* updating package ([3f643c1](https://github.com/stairwaytowonderland/repository-create/commit/3f643c1e0707e1500c4672b435e679004b8f9101))
+
 ## [1.110.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.109.0...v1.110.0) (2026-12-17)
 
 ### ✨ Features
