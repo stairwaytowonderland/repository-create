@@ -16,7 +16,7 @@ export async function createActionPolicies(
 
 	for (const actionPolicy of actionPolicies) {
 		core.info(`  Creating action policy "${actionPolicy.name}"...`)
-		core.info(`Action policy details: ${JSON.stringify(actionPolicy, null, 2)}`)
+		core.info(`  Action policy details: ${JSON.stringify(actionPolicy, null, 2)}`)
 		try {
 			const { data } = await octokit.request('POST /repos/{owner}/{repo}/actions/policies', {
 				owner,
