@@ -1,3 +1,9 @@
+## [1.114.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.113.0...v1.114.0) (2026-12-18)
+
+### ✨ Features
+
+* updating repo-defaults ([97e9ed1](https://github.com/stairwaytowonderland/repository-create/commit/97e9ed118e1723f983d63326b3f84da6d40e3d35))
+
 ## [1.113.0](https://github.com/stairwaytowonderland/repository-create/compare/v1.112.0...v1.113.0) (2026-12-17)
 
 ### ✨ Features
