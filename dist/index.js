@@ -75094,27 +75094,27 @@ const rulesetDefaults = [
             },
         },
         rules: [
-        // /**
-        //  * Require a pull request before merging.
-        //  * https://docs.github.com/en/rest/repos/rules#create-a-repository-ruleset
-        //  */
-        // {
-        // 	type: 'pull_request',
-        // 	parameters: {
-        // 		allowed_merge_methods: ['squash'],
-        // 		required_approving_review_count: 1,
-        // 		dismiss_stale_reviews_on_push: true,
-        // 		require_code_owner_review: false,
-        // 		require_last_push_approval: false,
-        // 		required_review_thread_resolution: true,
-        // 	},
-        // },
-        // /** Require linear history (no merge commits). */
-        // { type: 'required_linear_history' },
-        // /** Prevent deletion of the protected branch. */
-        // { type: 'deletion' },
-        // /** Prevent force pushes (non-fast-forward updates). */
-        // { type: 'non_fast_forward' },
+            /**
+             * Require a pull request before merging.
+             * https://docs.github.com/en/rest/repos/rules#create-a-repository-ruleset
+             */
+            {
+                type: 'pull_request',
+                parameters: {
+                    allowed_merge_methods: ['squash'],
+                    required_approving_review_count: 1,
+                    dismiss_stale_reviews_on_push: true,
+                    require_code_owner_review: false,
+                    require_last_push_approval: false,
+                    required_review_thread_resolution: true,
+                },
+            },
+            /** Require linear history (no merge commits). */
+            { type: 'required_linear_history' },
+            /** Prevent deletion of the protected branch. */
+            { type: 'deletion' },
+            /** Prevent force pushes (non-fast-forward updates). */
+            { type: 'non_fast_forward' },
         ],
         /**
          * Actors that can bypass this ruleset.
@@ -75134,38 +75134,38 @@ const actionPolicyDefaults = [
          */
         enforcement: 'active',
         rules: [
-            {
-                type: 'restrict_actions_actors',
-                parameters: {
-                    allowed_actors: [
-                        /** Maintain: https://github.com/organizations/stairwaytowonderland/settings/roles */
-                        {
-                            id: 2,
-                            type: 'RepositoryRole',
-                        },
-                        /** dependabot[bot] */
-                        {
-                            id: 49699333,
-                            type: 'Bot',
-                        },
-                        /** GitHub App: Organization Repo User */
-                        {
-                            id: 141417126,
-                            type: 'IntegrationInstallation',
-                        },
-                        /** GitHub App: Organization Repo Creator */
-                        {
-                            id: 141197730,
-                            type: 'IntegrationInstallation',
-                        },
-                        /** Developers: https://github.com/orgs/stairwaytowonderland/teams/developers */
-                        // {
-                        // 	id: 18093812,
-                        // 	type: 'Team',
-                        // },
-                    ],
-                },
-            },
+        // {
+        // 	type: 'restrict_actions_actors',
+        // 	parameters: {
+        // 		allowed_actors: [
+        // 			/** Maintain: https://github.com/organizations/stairwaytowonderland/settings/roles */
+        // 			{
+        // 				id: 2,
+        // 				type: 'RepositoryRole',
+        // 			},
+        // 			/** dependabot[bot] */
+        // 			{
+        // 				id: 49699333,
+        // 				type: 'Bot',
+        // 			},
+        // 			/** GitHub App: Organization Repo User */
+        // 			{
+        // 				id: 141417126,
+        // 				type: 'IntegrationInstallation',
+        // 			},
+        // 			/** GitHub App: Organization Repo Creator */
+        // 			{
+        // 				id: 141197730,
+        // 				type: 'IntegrationInstallation',
+        // 			},
+        // 			/** Developers: https://github.com/orgs/stairwaytowonderland/teams/developers */
+        // 			// {
+        // 			// 	id: 18093812,
+        // 			// 	type: 'Team',
+        // 			// },
+        // 		],
+        // 	},
+        // },
         ],
     },
 ];
