@@ -65,7 +65,7 @@
 		"prettier": "^3.10.2",
 		"rimraf": "^6.1.5",
 		"rollup": "^4.71.0",
-		"rollup-plugin-license": "^3.7.1",
+		"rollup-plugin-license": "^3.8.0",
 		"semantic-release": "^25.0.5",
 		"semantic-release-export-data": "^1.2.0",
 		"tslib": "^2.8.1",
